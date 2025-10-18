@@ -19,7 +19,7 @@ This repository provides a minimal code example to apply Chebyshev polynomial co
 ## License
 This repository is licensed under the MIT License.
 
-## Workflow Diagram (optional)
+## Workflow Diagram
 
 ``` mathematica
 Control Sample SFR offset (CIGALE - MAGPHYS)
