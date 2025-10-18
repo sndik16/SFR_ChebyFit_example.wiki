@@ -16,7 +16,7 @@
 
 ```
 
-##Notes:
+## Notes:
 
 For this minimal example, only a small example datasets are included in the repository.
 The larger datasets are part of a paper in review (Stone et al. in review, ApJ), and are planned to be available upon publication.
