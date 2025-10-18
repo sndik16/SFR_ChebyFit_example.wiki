@@ -14,16 +14,20 @@ This repository provides a minimal code example to apply Chebyshev polynomial co
 * Fit Chebyshev polynomial to obtain correction function.
 * Apply corrections to quasar SFR data.
 * Save corrected SFRs for analysis.
+* Provide visualizations of the fitted polynomial curve and of the corrected SFR points.
 
 ## License
 This repository is licensed under the MIT License.
 
 ## Workflow Diagram (optional)
 
-Control Sample SFR (CIGALE - MAGPHYS)
+Control Sample SFR offset (CIGALE - MAGPHYS)
         |
         v
  Chebyshev Fit (degree=2)
         |
         v
-Apply Correction --> Corrected Quasar SFRs
+Apply Correction --> Corrected Quasar SFRs --> saved as output table (with units)
+        |
+        v
+Create plots for visualization
