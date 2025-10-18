@@ -21,6 +21,7 @@ This repository is licensed under the MIT License.
 
 ## Workflow Diagram (optional)
 
+``` mathematica
 Control Sample SFR offset (CIGALE - MAGPHYS)
         |
         v
@@ -31,3 +32,4 @@ Apply Correction --> Corrected Quasar SFRs --> saved as output table (with units
         |
         v
 Create plots for visualization
+```
