@@ -3,7 +3,7 @@
 ## Included Data Files
 
 * quasar_subsample_sfrcigale.fits: Example quasar SFRs from CIGALE.
-* sfroffset.fits: Example SFR offsets (CIGALE – MAGPHYS).
+* sfroffset.fits: Example SFR offsets (CIGALE – MAGPHYS) for normal galaxies.
 * figure_*.pdf: Plots generated from the example workflow.
 
 ## Column Descriptions
